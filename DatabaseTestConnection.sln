@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseTestConnection", "DatabaseTestConnection\DatabaseTestConnection.csproj", "{3F4B8DFD-66DB-4B7D-A8D0-6A34400E5DCE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F4B8DFD-66DB-4B7D-A8D0-6A34400E5DCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F4B8DFD-66DB-4B7D-A8D0-6A34400E5DCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F4B8DFD-66DB-4B7D-A8D0-6A34400E5DCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F4B8DFD-66DB-4B7D-A8D0-6A34400E5DCE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1DB28A64-3AD3-48E3-8D37-947FC58E9ED4}
+	EndGlobalSection
+EndGlobal
